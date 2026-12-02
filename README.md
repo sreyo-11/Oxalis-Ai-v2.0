@@ -176,6 +176,19 @@ npm run dev
 
 
 ---
+## API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/health` | Health check for backend service and Redis/Qdrant status |
+| `POST` | `/plan` | Submit a new blueprint generation job (`topic`, `timeframe`, `context`) |
+| `GET` | `/plan/{job_id}` | Poll job status, live agent logs, and final markdown blueprint |
+
+## Contributors
+
+* **Sreyo** ([@sreyo-11](https://github.com/sreyo-11)) — Architecture & Core Pipeline
+* **Pallabi Barman** ([@Pallabi74](https://github.com/Pallabi74)) — Co-Developer, RAG & Frontend Integration
+
 
 ## License
 
